@@ -1,5 +1,7 @@
 # Win11 Featherweight — shrink Windows 11 in place on small-storage PCs
 
+
+![Win11 Featherweight](docs/cover.png)
 **One-click tool that makes a cramped Windows 11 dramatically smaller — without
 reinstalling, and without touching your files or programs.** Built for machines like
 a Dell Chromebook 3100 running Windows 11 on **16 GB** of storage, where Windows
